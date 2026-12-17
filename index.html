@@ -67,6 +67,13 @@ section.alt .card{background:rgba(11,20,38,.6)}
 .faq details{border-top:1px solid var(--line);padding:18px 0}
 .faq summary{cursor:pointer;font-weight:600;font-size:19px}
 .faq details p{color:var(--soft);margin:10px 0 0}
+.org{display:grid;grid-template-columns:auto minmax(0,1fr);gap:32px;align-items:start;margin-top:12px}
+.avatar{width:120px;height:120px;border-radius:50%;background:var(--torch);display:flex;align-items:center;justify-content:center;font-family:"Space Grotesk";font-weight:700;font-size:44px}
+.org h3{font-size:32px;margin-bottom:6px}
+.org .role{color:var(--torch-soft);font-weight:600;margin:0 0 16px}
+.org ul{margin:0 0 20px;padding-left:20px;color:var(--soft)}
+.org li{margin:6px 0}
+@media (max-width:640px){.org{grid-template-columns:1fr}}
 footer{padding:40px 0 56px;color:var(--muted);font-size:14px;border-top:1px solid rgba(52,80,126,.5)}
 footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
 @media (max-width:640px){.links{display:none}nav .btn{display:none}section{padding:60px 0}.form-wrap iframe{height:2200px}}
@@ -81,6 +88,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
 <a href="#program">Program</a>
 <a href="#hackathon">Hackathon</a>
 <a href="#qflex">Qflex</a>
+<a href="#organizator">Organizator</a>
 <a href="#faq">Întrebări</a>
 </div>
 <a class="btn" href="#inscriere">Înscrie-te</a>
@@ -156,7 +164,29 @@ footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
 </div>
 </section>
 
-<section id="faq" class="faq">
+<section id="organizator">
+<div class="wrap">
+<p class="eyebrow">ORGANIZATOR</p>
+<h2>Cine face bootcampul</h2>
+<div class="org">
+<div class="avatar" aria-hidden="true">CD</div>
+<div>
+<h3>Costin-Alexandru Deonise</h3>
+<p class="role">PyTorch Foundation Ambassador pentru România</p>
+<ul>
+<li>Singurul PyTorch Foundation Ambassador din România în 2026</li>
+<li>Asistent universitar la Automatică și Calculatoare, POLITEHNICA București, unde predă din 2022 pentru peste 1000 de studenți</li>
+<li>Doctorand la POLITEHNICA București, cu teza "Secure Energy-Efficient Scheduling for AI Workloads"</li>
+<li>Antrenor al lotului României la Olimpiada Internațională de Inteligență Artificială (IOAI 2026: 8 medalii din 8 elevi)</li>
+<li>AI Engineer la Qflex Technologies</li>
+</ul>
+<div class="cta"><a class="btn ghost" href="https://github.com/alexdeonise" target="_blank" rel="noopener">GitHub</a><a class="btn ghost" href="mailto:deonisealex@gmail.com">deonisealex@gmail.com</a></div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="faq" class="faq alt">
 <div class="wrap">
 <p class="eyebrow">ÎNTREBĂRI</p>
 <h2>Întrebări frecvente</h2>
