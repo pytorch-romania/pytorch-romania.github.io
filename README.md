@@ -1,4 +1,11 @@
-# Winter AI Bootcamp 2026
+# PyTorch Romania Community
 
-Pagina evenimentului PyTorch Romania Community, Bușteni, România, 18-20 decembrie 2026.
-Partener oficial: Qflex Technologies.
+Source of [pytorch-romania.github.io](https://pytorch-romania.github.io).
+
+## Events
+
+| Event | When | Where | Materials |
+|---|---|---|---|
+| Winter AI Bootcamp 2026 | December 18-20, 2026 | Bușteni, Romania | [`winter-ai-bootcamp-2026/`](winter-ai-bootcamp-2026) |
+
+Official partner: Qflex Technologies
