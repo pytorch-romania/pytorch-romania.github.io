@@ -78,6 +78,12 @@ section.alt .card{background:rgba(11,20,38,.6)}
 .lang{color:var(--soft);font-weight:600;font-size:15px;text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:8px 14px}
 .lang:hover{color:#fff;border-color:#fff}
 .navr{display:flex;align-items:center;gap:12px}
+.countdown{display:inline-flex;align-items:center;gap:14px;flex-wrap:wrap;margin-top:22px;padding:12px 18px;border:1px solid var(--line);border-radius:16px;background:rgba(11,20,38,.6)}
+.countdown .lbl{color:var(--soft);font-weight:600}
+.countdown .t{display:flex;gap:8px}
+.countdown .u{min-width:58px;text-align:center;background:var(--mid);border-radius:10px;padding:6px 8px}
+.countdown .u b{display:block;font-family:"Space Grotesk";font-size:26px;color:#fff;font-variant-numeric:tabular-nums}
+.countdown .u small{color:var(--muted);font-size:12px}
 footer{padding:40px 0 56px;color:var(--muted);font-size:14px;border-top:1px solid rgba(52,80,126,.5)}
 footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
 @media (max-width:640px){.links{display:none}nav .btn{display:none}section{padding:60px 0}.form-wrap iframe{height:2200px}}
@@ -107,6 +113,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
 <div class="cta">
 <a class="btn" href="https://forms.gle/VNnZenSqKxmx84Qx8" target="_blank" rel="noopener">Apply now</a>
 </div>
+<div class="countdown" data-deadline="2026-12-17T20:00:00+02:00"><span class="lbl">Applications close in</span><span class="t"><span class="u"><b data-k="h">--</b><small>h</small></span><span class="u"><b data-k="m">--</b><small>m</small></span><span class="u"><b data-k="s">--</b><small>s</small></span></span></div>
 </div>
 <svg class="mtn" viewBox="0 0 1440 360" preserveAspectRatio="none" aria-hidden="true">
 <path d="M0 220 L200 110 L320 170 L500 50 L620 130 L740 90 L930 0 L1090 120 L1200 85 L1440 190 L1440 360 L0 360 Z" fill="#14233f"/>
@@ -161,6 +168,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
 <p class="eyebrow">APPLICATION</p>
 <h2>Apply</h2>
 <p class="lead">Limited spots, for students only. We select the most motivated applicants and you receive the result by email.</p>
+<div class="countdown" data-deadline="2026-12-17T20:00:00+02:00"><span class="lbl">Applications close in</span><span class="t"><span class="u"><b data-k="h">--</b><small>h</small></span><span class="u"><b data-k="m">--</b><small>m</small></span><span class="u"><b data-k="s">--</b><small>s</small></span></span></div>
 <div class="cta" style="margin-top:28px"><a class="btn" style="font-size:20px;padding:16px 36px" href="https://forms.gle/VNnZenSqKxmx84Qx8" target="_blank" rel="noopener">Open the form</a></div>
 </div>
 </section>
@@ -204,5 +212,13 @@ footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
 <span>PyTorch Romania Community | Winter AI Bootcamp 2026 | Official partner Qflex Technologies</span>
 </div>
 </footer>
+<script>
+(function(){var els=document.querySelectorAll('.countdown');if(!els.length)return;var end=new Date(els[0].dataset.deadline).getTime();
+function pad(n){return String(n).padStart(2,'0')}
+function tick(){var d=end-Date.now();els.forEach(function(el){if(d<=0){el.innerHTML='<span class="lbl">Applications are closed. Selected participants will be notified by email.</span>';return}
+var h=Math.floor(d/3600000),m=Math.floor(d%3600000/60000),s=Math.floor(d%60000/1000);
+el.querySelector('[data-k=h]').textContent=pad(h);el.querySelector('[data-k=m]').textContent=pad(m);el.querySelector('[data-k=s]').textContent=pad(s)});
+if(d>0)setTimeout(tick,1000)}tick()})();
+</script>
 </body>
 </html>
