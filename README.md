@@ -1,11 +1,11 @@
 # PyTorch Romania Community
 
-Source of [pytorch-romania.github.io](https://pytorch-romania.github.io).
+Homepage of [pytorch-romania.github.io](https://pytorch-romania.github.io). It redirects to the current event.
 
 ## Events
 
-| Event | When | Where | Materials |
+| Event | When | Where | Repository |
 |---|---|---|---|
-| Winter AI Bootcamp 2026 | December 18-20, 2026 | Bușteni, Romania | [`winter-ai-bootcamp-2026/`](winter-ai-bootcamp-2026) |
+| Winter AI Bootcamp 2026 | December 18-20, 2026 | Bușteni, Romania | [pytorch-romania/winter-ai-bootcamp-2026](https://github.com/pytorch-romania/winter-ai-bootcamp-2026) |
 
 Official partner: Qflex Technologies
