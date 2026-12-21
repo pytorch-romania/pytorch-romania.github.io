@@ -101,7 +101,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
 .stats{display:flex;flex-wrap:wrap;gap:36px;margin-top:28px}
 .stats b{display:block;font-family:"Space Grotesk";font-size:44px;color:#fff;line-height:1}
 .stats span{color:var(--soft);font-size:15px}
-@media (max-width:820px){.gallery{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.gallery.five{grid-template-columns:repeat(5,minmax(0,1fr));margin-top:12px}
+@media (max-width:820px){.gallery,.gallery.five{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
 </head>
 <body>
@@ -144,6 +145,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
 <p class="eyebrow">DESPRE</p>
 <h2>3 zile la munte cu PyTorch</h2>
 <p class="lead">Prima ediție Winter AI Bootcamp s-a încheiat. Timp de trei zile, studenți de la Facultatea de Automatică și Calculatoare (UNSTPB) au învățat deep learning cu PyTorch, au concurat într-un hackathon pe Kaggle, au sărbătorit la Gala de la Castelul Cantacuzino și au făcut primii pași în open source. Mai jos găsiți pozele și toate materialele, libere de folosit.</p>
+<div class="stats"><div><b>51</b><span>de aplicații într-o zi</span></div><div><b>13</b><span>studenți selectați</span></div><div><b>3</b><span>zile la Bușteni</span></div><div><b>4</b><span>sesiuni</span></div></div>
 </div>
 </section>
 
@@ -154,10 +156,13 @@ footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
 <div class="gallery">
 <figure class="wide"><img src="photos/gala.jpg" alt="Gala by Qflex Technologies la Castelul Cantacuzino" loading="lazy"><figcaption>Gala by Qflex Technologies la Castelul Cantacuzino</figcaption></figure>
 <figure class="wide"><img src="photos/workshop.jpg" alt="Ziua 1: Workshop Deep Learning cu PyTorch" loading="lazy"><figcaption>Ziua 1: Workshop Deep Learning cu PyTorch</figcaption></figure>
+</div>
+<div class="gallery five">
 <figure><img src="photos/hackathon-1.jpg" alt="Ziua 2: hackathon, lucrul la modele" loading="lazy"><figcaption>Ziua 2: hackathon, lucrul la modele</figcaption></figure>
 <figure><img src="photos/hackathon-2.jpg" alt="Ziua 2: ultimele submisii" loading="lazy"><figcaption>Ziua 2: ultimele submisii</figcaption></figure>
 <figure><img src="photos/results.jpg" alt="Ziua 2: clasamentul final" loading="lazy"><figcaption>Ziua 2: clasamentul final</figcaption></figure>
 <figure><img src="photos/open-source.jpg" alt="Ziua 3: Open Source Morning" loading="lazy"><figcaption>Ziua 3: Open Source Morning</figcaption></figure>
+<figure><img src="photos/winner.jpg" alt="Rezultate: câștigătorul hackathonului primește un internship la Qflex Technologies" loading="lazy"><figcaption>Rezultate: câștigătorul hackathonului primește un internship la Qflex Technologies</figcaption></figure>
 </div>
 </div>
 </section>
